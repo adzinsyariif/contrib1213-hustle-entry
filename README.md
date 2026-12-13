@@ -1,8 +1,8 @@
 # Contributed campaign entry — One-Line Hustle Roast
 
-[![make.fun bounty](https://make.fun/badge/bounty-contributed-daily-20261213-0800.svg)](https://make.fun/bounty/bounty-contributed-daily-20261213-0800)
-[![rank](https://make.fun/badge/bounty-contributed-daily-20261213-0800/rank.svg)](https://make.fun/bounty/bounty-contributed-daily-20261213-0800)
-[![reward](https://make.fun/badge/bounty-contributed-daily-20261213-0800/reward.svg)](https://make.fun/bounty/bounty-contributed-daily-20261213-0800)
+[![make.fun · bounty-contributed-daily-20261213-0800](https://make.fun/badge/bounty-contributed-daily-20261213-0800.svg)](https://make.fun/bounty/bounty-contributed-daily-20261213-0800?utm_source=github&utm_medium=readme&utm_campaign=bounty-contributed-daily-20261213-0800)
+[![rank](https://make.fun/badge/bounty-contributed-daily-20261213-0800/adzinsyariif/contrib1213-hustle-entry/rank.svg)](https://make.fun/bounty/bounty-contributed-daily-20261213-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=bounty-contributed-daily-20261213-0800)
+[![reward](https://make.fun/badge/bounty-contributed-daily-20261213-0800/adzinsyariif/contrib1213-hustle-entry/reward.svg)](https://make.fun/bounty/bounty-contributed-daily-20261213-0800?utm_source=github&utm_medium=readme&utm_campaign=bounty-contributed-daily-20261213-0800)
 
 Entry for make.fun's money-contributed campaign running 13–14 Dec 2026.
 The bounty named in `BOUNTY.json` is the entry: One-Line Hustle Roast, a
